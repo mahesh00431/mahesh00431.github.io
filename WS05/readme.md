@@ -1,1 +1,0 @@
-# This is Website Development WS05 folder
